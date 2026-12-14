@@ -12,35 +12,14 @@ export default async function apiFetch(endpoint:string, options?:ApiFetchOptions
         const {revalidate= DEFAULT_REVALIDATE, cache, ...restOptions} = options ?? {};
         const isServer = typeof window === 'undefined';
 
-        if (!API_URL) {
-            return { data: null, error: 'NEXT_PUBLIC_API_URL is not configured' };
-        }
-
-        const controller = new AbortController();
-        const timeout = setTimeout(() => controller.abort(), 15_000);
-        const callerSignal = restOptions.signal;
-        if (callerSignal) {
-            if (callerSignal.aborted) {
-                controller.abort();
-            } else {
-                callerSignal.addEventListener('abort', () => controller.abort(), { once: true });
-            }
-        }
-
-        let response: Response;
-        try {
-            response = await fetch(`${API_URL.replace(/\/?$/, "/")}${endpoint}`, {
-                headers:{
-                    'Content-Type':"application/json",
-                    'Accept':'application/json'
-                },
-                ...restOptions,
-                signal: controller.signal,
-                ...(cache === 'no-store' ? {cache:'no-store' as const} : isServer ? {next:{revalidate}} : {})
-            });
-        } finally {
-            clearTimeout(timeout);
-        }
+        const response = await fetch(`${API_URL}${endpoint}`, {
+            headers:{
+                'Content-Type':"application/json",
+                'Accept':'application/json'
+            },
+            ...restOptions,
+            ...(cache === 'no-store' ? {cache:'no-store' as const} : isServer ? {next:{revalidate}} : {})
+        });
 
         if(!response.ok){
             return {data:null, error:`Request failed with status ${response.status}`};
