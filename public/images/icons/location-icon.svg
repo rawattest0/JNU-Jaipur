@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="32" height="32" viewBox="0 0 32 32">
+  <defs>
+    <clipPath id="clip-path">
+      <path id="path2511" d="M0-682.665H32v32H0Z" transform="translate(0 682.665)"/>
+    </clipPath>
+  </defs>
+  <g id="g2505" transform="translate(0 682.665)">
+    <g id="g2507" transform="translate(0 -682.665)">
+      <g id="g2509" clip-path="url(#clip-path)">
+        <g id="g2515" transform="translate(5.688 0.937)">
+          <path id="path2517" d="M-209.687-612.54c-3.75-5.625-10.312-13.25-10.312-19.812a10.324,10.324,0,0,1,10.313-10.312,10.324,10.324,0,0,1,10.313,10.313C-199.374-625.79-205.937-618.165-209.687-612.54Z" transform="translate(219.999 642.665)" fill="none" stroke="#ff8000" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="g2519" transform="translate(11.313 6.563)">
+          <path id="path2521" d="M-95.312-190.625A4.693,4.693,0,0,1-100-195.312,4.693,4.693,0,0,1-95.312-200a4.693,4.693,0,0,1,4.688,4.688A4.693,4.693,0,0,1-95.312-190.625Z" transform="translate(100 200)" fill="none" stroke="#ff8000" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

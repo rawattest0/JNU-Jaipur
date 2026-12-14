@@ -1,0 +1,97 @@
+/* Main Sidebar */
+
+/* Bottom Fixed Tabs */
+.mobile_bottom_tabs { display: grid; grid-template-columns: repeat(3, 1fr); background-color: var(--color-cf); position: fixed; z-index: 1092; bottom: 0; width: 100%;}
+.mobile_bottom_tabs button { border-top: .2rem solid var(--color-f7); color: var(--color-f5); font: var(--font-14); padding-block: 1rem 1.2rem; height: 100%; }
+.mobile_bottom_tabs button:last-child { border-right: 0; }
+.mobile_bottom_tabs button.active { background: var(--color-white); color: var(--color-cf); border: transparent; }
+.mobile_bottom_tabs button:after { background-color: #ffffff46; height: 2.2rem; top: 1rem; }
+
+/* Sidebar main menu */
+.mobile_menu { position: fixed; top: 0; right: -100%; width: 100%; max-width: 100%; height: 100vh; height: 100dvh; background: var(--color-f5); z-index: 99999; display: flex; flex-direction: column; transition: right 0.4s ease, visibility 0.4s ease; overflow: hidden; visibility: hidden; }
+.mobile_menu.active { right: 0; visibility: visible; }
+.mobile_menu_header { position: absolute; right: 2.2rem; top: 2.2rem; z-index: 9999;}
+.mobile_menu_header button.close_menu { min-width: 2.2rem; }
+.mobile_menu_header button.close_menu  img { filter: brightness(1) invert(0); width: 1.4rem; height: 1.4rem; }
+.mobile_menu_header button.close_menu::after { background-color: transparent; }
+.mobile_main_navigation { width: 100%; padding-inline: 1.6rem 2.2rem; padding-block: 7.3rem 8.3rem; }
+.mobile_main_links { list-style: none; padding: 0; margin: 0; }
+/* .mobile_main_links */
+.mobile_main_links li { width: 100%; }
+.mobile_main_links li .mobil_main_li { display: flex; justify-content: space-between; align-items: center; margin-bottom: 2.1rem;cursor: pointer; }
+.mobile_main_links li.open .submenu_toggle:after { transform: rotate(90deg); }
+.mobile_main_links li.open { margin-bottom: 2rem; }
+
+.mobile_main_links li button { display: flex; justify-content: space-between; align-items: center; color: var(--color-cf); font: var(--font-21); font-weight: var(--fw-500); text-decoration: none; line-height: 1.4; }
+.mobile_main_links li button::after{background-color: transparent;}
+.school_mobile_navigation .mobile_main_links li .mobil_main_li > a { display: flex; align-items: center; color: var(--color-cf); font: var(--font-21); font-weight: var(--fw-500); text-decoration: none; line-height: 1.4; }
+/* .mobile_main_links li:not(:last-child) a { margin-bottom: 2.1rem; } */
+/* .mobile_main_links li a::after { content: ""; background-image: url(/images/icons/nav-arrow-next.svg); background-repeat: no-repeat; background-size: contain; width: 1.7rem; height: 1.2rem; display: inline-block; filter: brightness(0); } */
+/* .mobile_main_links li .submenu_toggle{min-width:1.2rem; height:1.2rem; padding-left: 2rem;} */
+.mobile_main_links li .submenu_toggle:after { content: ""; filter: brightness(0); background-color: #0000; background-image: url(/images/icons/nav-arrow-next.svg); background-repeat: no-repeat; background-size: contain; position: absolute; height: 1.1rem; width: 1.1rem; top:0.5rem; transition: all 0.3s; }
+.mobile_other_links { list-style: none; padding: 0; padding-top: 2.6rem; margin-top: 2.6rem; border-top: 0.1rem solid #D6D6D6; }
+.mobile_other_links li a { display: block; padding-bottom: 1.7rem; color: var(--color-black); font: var(--font-16); font-weight: var(--fw-300); }
+.mobile_menu_section { width: 100%; }
+.mobile_menu_section h4 { font: var(--font-14); font-weight: var(--fw-600); text-align: center; color: var(--color-black); letter-spacing: 2.1; margin-bottom: 2.4rem; }
+.mobile_menu_section ul { padding: 0; margin: 0; list-style: none; }
+.mobile_menu_section ul li { border-bottom: 0.1rem dashed #ddd; }
+.mobile_menu_section ul li:last-child { border-bottom: 0; }
+.mobile_main_links ul.mobile_submenu { background: var(--color-white);padding: 1rem 2rem;; border-radius: 0.5rem; }
+.mobile_main_links ul.mobile_submenu>li>a { color: var(--color-black); font: var(--font-16); font-weight: var(--fw-300); padding-bottom: 1rem; margin-bottom: 1rem; display: block; }
+.mobile_main_links ul.mobile_submenu > li:not(:last-child) > a {
+    border-bottom: 0.1rem dashed #ddd;
+}
+/* Course tab */
+.mobile_menu_content { flex: 1; width: 100%; overflow-y: auto; overflow-x: hidden; scrollbar-width: none; z-index: 1091; background: var(--color-f5); height: 100vh; position: fixed; top: 100vh; opacity: 0; visibility: hidden; transition:all 0.3s ease-in-out; }
+.mobile_menu_content.active{top:0; opacity: 1; visibility: visible;}
+.mobile_menu_content.courses .courses-program-offered { padding-block: 3.3rem 2.3rem; padding-inline: 1.7rem; border-bottom: 0.1rem solid #C2C2C2; }
+.mobile_menu_content.courses .courses-program-offered ul li:last-child { padding-bottom: 0; margin-bottom: 0; }
+.mobile_menu_content.courses .courses-browse-by-school { padding-block:2rem 2.6rem; padding-inline: 1.7rem; }
+.mobile_menu_content.courses .mobile_menu_section h4 { text-align: left; }
+.mobile_menu_content.courses ul li { font: var(--font-14); padding-block: 0 1.6rem; margin-bottom: 1.7rem; position: relative; font-weight: var(--fw-300); }
+.mobile_menu_content.courses ul li:after { content: ""; background-image: url(/images/icons/nav-arrow-next.svg); background-repeat: no-repeat; background-size: contain; width: 1.7rem; height: 1.2rem; display: inline-block; filter: brightness(0); right: 0; position: absolute; }
+.mobile_menu_content.courses ul li a:hover { color: var(--color-cf); }
+/* Admission tab */
+.mobile_menu_content.admissions h3 { font: var(--font-34); letter-spacing: -1.36; text-align: center; color: var(--color-cf); line-height: 1.17; margin-bottom: 4.2rem; }
+.mobile_menu_content.admissions .admissions-admission-open-26 { padding-inline: 1.2rem; padding-block: 4.2rem 5.3rem; }
+.mobile_menu_content.admissions .mobile_menu_section h4 { margin-bottom: 0.8rem; }
+.mobile_menu_content.admissions ul { padding-inline: 1.2rem; }
+.mobile_menu_content.admissions ul li { font: var(--font-16); margin-bottom: 2rem; padding-block: 0 2.2rem; text-align: center; }
+.mobile_admis_btns { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; margin-top: 1.6rem; }
+.mobile_admis_btns .admi_brochure_btn { font: var(--font-12); color: var(--color-black); border: 1px solid var(--color-cf); z-index: 1; align-items: center; text-align: center; gap: 1.4rem; padding: .7rem 1.3rem; line-height: 1; display: flex; position: relative; overflow: hidden; }
+.mobile_admis_btns .admi_brochure_btn img { max-width: 0.9rem; }
+.mobile_admis_btns .admi_brochure_btn:hover:before { transform: translateX(0); }
+.mobile_admis_btns .admi_brochure_btn:before { content: ""; background: var(--color-white); z-index: -1; transition: transform .4s; position: absolute; inset: 0; transform: translateX(-101%); }
+.mobile_admis_btns .admi_applynow { display: inline-block; color: var(--color-black); background-color: var(--color-fa); font: var(--font-12); z-index: 1; border: 1px solid var(--color-fa); padding: 0.7rem 3rem; font-weight: 400; line-height: 1.2; transition: color .4s; position: relative; text-align: center; overflow: hidden; }
+.mobile_admis_btns .admi_applynow:before { content: ""; background: var(--color-06); z-index: -1; transition: transform .4s; position: absolute; inset: 0; transform: translateX(-101%); }
+.mobile_admis_btns .admi_applynow:hover { color: var(--color-white); border-color: var(--color-06); }
+.mobile_admis_btns .admi_applynow:hover:before { transform: translateX(0); }
+
+.mobile_menu_content .mobile_tab_content{height: 100%; overflow: scroll; padding-bottom: 4rem;}
+
+/* Contact tab */
+.mobile_menu_content.contact { padding-block: 4.7rem; padding-inline: 2.6rem; }
+.mobile_menu_section .mobile_contact_list li { text-align: center; font: var(--font-16); line-height: 1.87; padding-block: 2.4rem; padding-inline: 1.6rem; color: var(--color-23); }
+.mobile_menu_section .mobile_contact_list li img { width: 3.2rem; height: 3.2rem; margin-bottom: 1.6rem; margin-inline: auto; }
+.mobile_menu_content::-webkit-scrollbar { display: none; }
+
+/* Tab Menu Sections */
+
+.mobile_menu_content .mobile_tab_content { position: relative; overflow: hidden; padding-bottom: 0; }
+.mobile_tab_panel,
+.mobile_program_panel { position: absolute; inset: 0; width: 100%; height: 100%; overflow-y: auto; background: var(--color-f5); transition: transform 0.35s ease-in-out; }
+.mobile_tab_panel { transform: translateX(0); }
+.mobile_tab_panel--hidden { transform: translateX(-100%); }
+.mobile_program_panel { transform: translateX(100%); display: flex; }
+.mobile_program_panel--active { transform: translateX(0); }
+.mobile_degree_link { width: 100%; padding: 0; border: 0; background: transparent; color: inherit; font: inherit; font-weight: inherit; text-align: left; cursor: pointer; }
+.mobile_program_back { position: sticky; top: 0; flex: 0 0 2.4rem; height: 100%; min-height: 100%; padding: 0; border: 0; background: #c62968; cursor: pointer; }
+.mobile_program_back::before { content: ""; position: absolute; top: 4.7rem; left: 0.9rem; width: 0.8rem; height: 0.8rem; border-left: 0.1rem solid #fff; border-bottom: 0.1rem solid #fff; transform: rotate(45deg); }
+.mobile_program_panel_content { flex: 1; min-width: 0; padding: 3.3rem 1.7rem 2.3rem; overflow-y: auto; }
+.mobile_program_panel_content h4 { margin: 0 0 2.4rem; color: var(--color-black); font: var(--font-14); font-weight: var(--fw-600); letter-spacing: 0.2rem; text-transform: uppercase; }
+.mobile_program_panel_content ul { padding: 0; margin: 0; list-style: none; }
+.mobile_menu_content.courses .mobile_program_panel_content ul li { position: relative; margin-bottom: 1.7rem; padding: 0 2.5rem 1.6rem 0; border-bottom: 0.1rem dashed #ddd; color: var(--color-black); font: var(--font-14); font-weight: var(--fw-300); }
+.mobile_menu_content.courses .mobile_program_panel_content ul li:last-child { border-bottom: 0; }
+.mobile_menu_content.courses .mobile_program_panel_content ul li::after { content: ""; position: absolute; top: 0.2rem; right: 0; display: inline-block; width: 1.7rem; height: 1.2rem; background: url(/images/icons/nav-arrow-next.svg) no-repeat center / contain; filter: brightness(0); }
+.mobile_program_panel_content ul li a { display: block; color: inherit; text-decoration: none; }
+.mobile_menu_status { padding: 1.7rem; color: var(--color-black); font: var(--font-14); }

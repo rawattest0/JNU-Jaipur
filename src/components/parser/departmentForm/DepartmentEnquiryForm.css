@@ -1,0 +1,18 @@
+/* all rules are scoped to .enq so they do not affect the rest of the site */
+/* .enq, .enq * { box-sizing: border-box; }
+.enq { width: 100%; max-width: 360px; padding: 44px 40px; background: rgba(55, 32, 38, .75); display: flex; flex-direction: column; color: #fff; text-align: left; } */
+/* .enq h3 { margin: 0; color: #fff; font-size: 22px; font-weight: 600; }
+.enq h4 { margin: 2px 0 24px; color: #fff; font-size: 14px; font-weight: 500; letter-spacing: .5px; }
+.enq input, .enq select { font: inherit; font-size: 12px; color: #ddd; background: transparent; border: 1px solid rgba(255,255,255,.18); border-radius: 0; height: 31px; padding: 0 9px; width: 100%; min-width: 0; margin: 0 0 13px; }
+.enq input::placeholder { color: #bbb; }
+.enq select { appearance: none; }
+.enq option { color: #222; } */
+.enq .enq-captcha { display: flex; gap: 6px; margin-bottom: 13px; }
+.enq .enq-captcha input { margin: 0; height: 36px; }
+.enq .enq-captchaBox { display: flex; align-items: center; background: #fff; color: #111; flex-shrink: 0; }
+.enq .enq-captchaBox span, .enq .enq-captchaBox svg { display: block; width: 104px; height: 29px; }
+.enq .enq-captchaBox button { background: none; border: 0; color: #111; width: 24px; height: 36px; cursor: pointer; font-size: 15px; }
+.enq .enq-consent { display: flex; gap: 8px; margin: 0 0 16px; font-size: 11px; line-height: 1.6; }
+.enq .enq-consent input { width: 12px; height: 12px; flex-shrink: 0; margin: 3px 0 0; }
+.enq .enq-submit { align-self: flex-start; background: #f4cf3d; color: #111; border: 0; padding: 7px 24px; font: inherit; font-size: 13px; cursor: pointer; }
+.enq p[role=status] { margin: 10px 0 0; font-size: 12px; color: #fff; }

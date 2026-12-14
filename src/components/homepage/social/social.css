@@ -1,0 +1,40 @@
+.jnu_social_wall{ padding-block: 20rem 22rem; text-align: center;}
+ul.social_media_link { display: flex; justify-content: center; gap: 2rem; padding: 0; list-style: none; margin-top: 2rem;}
+.footer_right ul.social_media_link { justify-content: flex-start;}
+ul.social_media_link li{ max-width: 3.9rem;}
+ul.social_media_link li a{ transition: transform 0.5s ease; display: block;}
+ul.social_media_link li a:hover{ transform: rotate(360deg);}
+.social_wall_grid{ list-style:none; margin-top: 8rem; display:grid; grid-template-columns: repeat(4, 1fr); gap: 0.2rem;}
+.social_wall_grid li{ position: relative;}
+.jnu_social_wall{padding-block:0rem 22rem;text-align:center;}
+ul.social_media_link{display:flex;justify-content:center;gap:2rem;padding:0;list-style:none;margin-top:2rem;}
+ul.social_media_link li{max-width:3.9rem;}
+ul.social_media_link li a{transition:transform 0.5s ease;display:block;}
+ul.social_media_link li a:hover{transform:rotate(360deg);}
+.social_wall_grid{padding:0;list-style:none;margin-top:8rem;display:grid;grid-template-columns:repeat(4,1fr);gap:0.2rem;}
+.social_linkicon{position: absolute;right: 2rem;top: 2rem;width: 2.9rem;height: 2.9rem;}
+
+
+@media(max-width:1536px) {
+    .jnu_social_wall{padding-block:10rem 12rem;}
+    .jnu_social_wall .container{max-width:min(934px,68.3748vw);}
+    ul.social_media_link{gap: 1.1rem; margin-top: 1.1rem;}
+    ul.social_media_link li{max-width:2.1rem;}
+    .social_wall_grid{margin-top:4.3rem;}
+
+}
+@media(max-width:991px) {
+    .jnu_social_wall{padding-block:5.2rem 5rem;}
+    .social_wall_grid{margin-top:3rem;}
+    .jnu_social_wall .container { max-width: min(100%); }
+}
+
+@media(max-width:767px) {
+    .jnu_social_wall{padding-block:4rem 4.2rem;}
+    .jnu_social_wall .head_title blockquote{margin-bottom:0;}
+    .jnu_social_wall ul.social_media_link{gap:1.9rem;margin-top:2.7rem;}
+    .jnu_social_wall ul.social_media_link li{max-width:3.9rem;}
+    .social_wall_grid{grid-template-columns:repeat(2,1fr);gap:1rem;margin-top:4.7rem;}
+    
+}
+

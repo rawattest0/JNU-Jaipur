@@ -1,0 +1,159 @@
+.our_alumni_section{padding-block:20rem;}
+.alumni_slider_section{padding-top:6rem;padding-left:1.5rem;}
+.alumni_header{display:flex;justify-content:space-between;align-items:center;}
+.alumni_header_right{display:flex;position:relative;gap:1rem;}
+.alumni_header .head_title blockquote{    margin-block: 3.7rem 2rem;}
+.alumni_header_right .alumni-prev,.alumni_header_right .alumni-next{position:relative;width:3rem;border:1px solid var(--color-cf);height:3rem;text-align:center;margin-top:0;left:0;right:0;}
+.alumni_header_right .alumni-prev::after,.alumni_header_right .alumni-next::after{font-size:1.2rem;color:var(--color-cf);}
+.alumni_header_right .alumni-prev:hover,.alumni_header_right .alumni-next:hover{background-color:var(--color-cf);}
+.alumni_header_right .alumni-prev:hover img,.alumni_header_right .alumni-next:hover img{filter:brightness(0) invert(1)}
+.alumni_header_right .alumni-prev:hover::after,.alumni_header_right .alumni-next:hover::after{color:var(--color-white);}
+.alumni_header_right .alumni-prev>svg, .alumni_header_right .alumni-next>svg{display: none;}
+.alumni_slider_bx .alumni_logo{max-width:15.2rem;position:absolute;top:3.5rem;left:5.6rem;}
+.alumni_slider_bx .alumni_logo img{max-height:13rem;}
+.alumni_bx_bottom{padding:4rem 6.5rem 7.4rem;}
+.alumni_slider_bx{position:relative;height:100%;}
+.alumni_slider_section .swiper-slide{height:auto;}
+.qoute_icon{max-width:6rem;margin-block:-7.6rem 3rem;display:block;position:relative;z-index:9;}
+.alumni_slider_bx::before{content:"";position:absolute;bottom:0;left:0rem;max-width:24.5rem;z-index:9;width:100%;height:4px;background:linear-gradient(to right,var(--color-fa) 0%,var(--color-fa) 6.5rem,var(--color-06) 6.5rem,var(--color-06) 100%);}
+.alumni_bx_bottom h4{font:var(--font-21);font-weight:300;margin-bottom:3rem;line-height:1.5;}
+.alumni_bx_bottom h5{font:var(--font-18);margin-bottom:0rem;font-weight:400;}
+.alumni_bx_bottom p{font:var(--font-14);font-weight:300;line-height:1.3;padding-top:0.5rem;}
+.alumni_bx_bottom p span{border-left:1px solid #CFCFCF;padding-left:1rem;margin-left:1rem;}
+.alumni_bx_bottom p span:empty{display:none;}
+.alumni_video{max-height:68rem;width:100%;object-fit:cover;}
+.alumni_mainsec  .alumni_bx_bottom p span{padding-top:1rem;display: block;border: none;padding-left: 0;margin-left: 0;}
+/* .alumni_img img{max-height:68rem;}*/
+.alumni_slider_section .alumni_img .alumni_video + .alumni_poster {
+    max-height:67.5rem;object-fit:cover;object-position:top;height:100%;
+}
+
+.happening_grid_3{ padding-top: 5rem;}
+
+
+/* .alumni_slider_section .swiper-slide.alumni-even .alumni_img img{max-height:63.5rem;object-fit:cover;object-position:top;height:100%;} */
+
+.alumni_slider_section .swiper-slide.alumni-even .alumni_bx_bottom{bottom:0;left:0;right:0;z-index:2;}
+/* .alumni_slider_section .swiper-slide:has(.alumni_video) .alumni_video .alumni_bx_bottom .qoute_icon,
+.alumni_slider_section .swiper-slide.alumni-even .alumni_bx_bottom h4{display:none;} */
+
+.alumni_slider_section .swiper-slide:has(.alumni_video) .alumni_video .alumni_bx_bottom *{color:var(--color-white);}
+
+/* .alumni_slider_section .swiper-slide.alumni-even .alumni_bx_bottom::before{content:"";position:absolute;background:transparent linear-gradient(180deg,#00000000 0%,#000000 100%) 0% 0% no-repeat padding-box;opacity:0.69;bottom:0;right:0;left:0;height:18rem;z-index:-1;} */
+.alumni_slider_section .swiper-slide .alumni_img img{max-height:39.5rem;object-fit:cover;object-position:top;}
+.alumni_bx_bottom h4:empty{ display: none;}
+
+
+
+/* .alumni_slider_section .swiper-slide:has(.alumni_video) .alumni_img img{max-height:65rem;} */
+.alumni_slider_section .swiper-slide:has(.alumni_video) .alumni_poster img{width:100%;max-height:63.5rem;max-height:63.5rem;object-fit:cover;object-position:top;}
+.alumni_slider_section .swiper-slide:has(.alumni_video) .alumni_video{width:100%;max-height:67.5rem;object-fit:cover;object-position:center;}
+.alumni_slider_bx .play-pause-btn{width:7rem;height:7rem;background-color:rgba(255,255,255,0.3);border-radius:7rem;position:absolute;top:2.8rem;right:2.8rem;color:var(--color-white);font:var(--font-24);z-index:10;}
+
+
+.alumni_cnt{position:absolute;bottom:4.7rem;left:3.2rem;z-index:2;}
+.alumni_cnt *{color:var(--color-white);}
+.alumni_cnt h5{font:var(--font-18);color:var(--color-white);}
+.alumni_cnt p{font:var(--font-14);font-weight:300;line-height:1.4;padding-top:0.5rem;}
+.alumni_cnt p span{border-left:1px solid #CFCFCF;padding-left:1rem;margin-left:1rem;}
+.alumni_slider_bx:has(video)::after{background:transparent linear-gradient(180deg,#00000000 0%,#000000 100%) 0% 0% no-repeat padding-box;opacity:0.69;position:absolute;bottom:0;left:0;right:0;height:18rem;content:"";z-index:0;}
+.alumni_slider_bx:has(video)::before{display:none;}
+.alumni_img{position:relative;}
+.alumni_video{width:100%;height:100%;object-fit:cover;display:none;}
+.play-btn{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);cursor:pointer;z-index:2;}
+.alumni_msg_desc{display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical;overflow:hidden;text-overflow:ellipsis;min-height:5.5rem;}
+
+.alumni_network_tabs{display:flex;justify-content:center;gap:1.5rem;margin-bottom:4rem;border-bottom:1px solid #dfdfdf;}
+.alumni_network_tabs button{padding:1.2rem 1rem 2rem;border:0;border-bottom:0.3rem solid transparent;background:transparent;color:#9e9e9e;cursor:pointer;font:var(--font-18);font-weight:600;letter-spacing:2.7px;text-transform:uppercase;}
+.alumni_network_tabs button:hover,.alumni_network_tabs button.active{border-bottom-color:var(--color-f2);color:var(--color-cf);}
+.alumni_network_empty{grid-column:1 / -1;text-align:center;}
+
+
+
+
+
+@media(max-width:1536px){
+    
+    .our_alumni_section{padding-block: 10rem 12.1rem;}
+    .our_alumni_section .container{max-width:min(934px,68.3748169vw);}
+    .alumni_header_right .alumni-prev, .alumni_header_right .alumni-next{top:1.5rem;width: 1.6rem; height: 1.6rem;padding: 0;display: inline-flex; justify-content: center;}
+    .alumni_header_right .alumni-prev>img, .alumni_header_right .alumni-next>img{width: 0.5rem; }
+    .alumni_slider_section{padding-top:3.1rem;}
+    .alumni_slider_bx .alumni_logo img{max-height:3.4rem;} 
+    .alumni_slider_bx .alumni_logo{top:1.5rem;left:2.5rem;}
+    .qoute_icon{max-width:3.2rem;margin-block:-5rem 1rem;}
+    .alumni_bx_bottom{padding: 3.2rem 3.3rem 2rem;}
+    .alumni_bx_bottom h4{margin-bottom: 1.5rem;}
+    .alumni_bx_bottom h4:empty{display: none;}
+    .alumni_bx_bottom p span{margin-left:0.5rem;padding-left:0.5rem;}
+    .alumni_bx_bottom p { padding-top: 1rem;}
+    .alumni_header_right{gap:0.4rem;}
+    .alumni_slider_bx .play-pause-btn{font:var(--font-21);width:3.7rem;height:3.7rem;top:0.8rem;right:1.4rem;}
+    .alumni_cnt{padding:2.2rem 1.7rem;bottom:0;left:0;}
+    .alumni_slider_bx:before{max-width:13.2rem;height:2px;background: linear-gradient(to right, var(--color-fa) 0%, var(--color-fa) 3.5rem, var(--color-06) 3.5rem, var(--color-06) 100%);}
+
+}
+@media(max-width:1280px){
+        .our_alumni_section {
+        padding-block: 6rem 8rem;
+    }
+}
+
+@media(max-width:991px){
+    .alumni_slider_section { padding-left: 0; }
+    .our_alumni_section .container { max-width: min(100%); }
+    .alumni_header .head_title blockquote { margin-block: 1rem 0rem; }
+    .our_alumni_section { padding-block: 5rem; }
+    .alumni_bx_bottom { padding:3.3rem 2rem 2rem; }
+    .our_alumni_section .arrow_box { margin-top: 1.5rem; justify-content: center; align-items: center; width: 2.4rem; height: 2.4rem; padding: .5rem; display: inline-flex }
+    .happening_grid_3 { padding-top: 3rem; } 
+    
+
+}
+
+@media(max-width:767px){
+    .our_alumni_section{position:relative;padding-block:4rem 9rem;}
+    .alumni_header{flex-direction:column;align-items:center;justify-content:center;text-align:center;padding-inline:0rem;}
+    .alumni_header_right { display: flex; position: absolute; bottom:6rem; }
+    .alumni_slider_section{padding-top:3.7rem;padding-left:0;}
+    .alumni_img>img{aspect-ratio:343 / 220;max-height:100%;object-fit:cover;object-position:top center;}
+    .alumni_slider_bx:before{display:none;}
+    .alumni_slider_bx .alumni_logo{max-width:9.1rem;top:1.9rem;left:1.4rem;}
+    .qoute_icon{max-width:4.3rem;margin-block:-6.5rem 3rem;margin-inline:auto;}
+    .alumni_bx_bottom{padding:4.1rem 1rem 0;text-align:center;}
+    .alumni_bx_bottom h4{font:var(--fw-300) 1.6rem / 1.6 var(--stack);margin-bottom:4rem;}
+    .alumni_bx_bottom h5{font:var(--fw-normal) 1.8rem / 1.25 var(--stack);}
+    .alumni_bx_bottom p{font:var(--fw-300) 1.4rem / 1.5 var(--stack);padding-top:0.5rem;}
+    .our_alumni_section:before{content:"";background:linear-gradient(to right,var(--color-fa) 0%,var(--color-fa) 6.5rem,var(--color-06) 6.5rem,var(--color-06) 100%);width:100%;max-width:24.5rem;height:4px;position:absolute;bottom:0;left:0;right:0;margin-inline:auto;}
+    .play-pause-btn{width:3rem;height:3rem;top:1.8rem;right:1.8rem;}
+    .alumni_slider_section .swiper-slide:has(.alumni_video) .alumni_img>img{max-height:100%;aspect-ratio:343 / 402;}
+    .alumni_cnt{bottom:2.7rem;left:2.2rem;}
+    .alumni_cnt h5{font:var(--fw-normal) 1.8rem / 1.25 var(--stack);}
+    .alumni_cnt p{font:var(--fw-300) 1.4rem / 1.5 var(--stack);}
+    .alumni_header_right .alumni-prev, .alumni_header_right .alumni-next{ width: 3rem; height: 3rem; }
+    .alumni_header_right .alumni-prev > img, .alumni_header_right .alumni-next > img { width: 0.6rem; }
+    .happening_grid_3{    grid-template-columns: repeat(1, 1fr);}
+    .happening_grid_3 .happening_col:nth-child(2) .happ_card .happ_next, .happening_grid_3 .happening_col:nth-child(3) .happ_card .happ_next{margin-right: 0;}
+
+}
+
+/* school Alumni Grid */
+.alumni_mainsec { padding-block: 12rem; }
+.alumni_mainsec .alumni_img { height: 40rem; overflow: hidden; }
+.alumni_mainsec .alumni_logo img { max-height: 8rem; max-width: 10rem; }
+@media(max-width:1536px) {
+    .alumni_mainsec { padding-block: 6rem; }
+    .gridbox_three { gap: 3rem; }
+    .alumni_mainsec .alumni_img { height: 30rem; }
+    .alumni_mainsec .alumni_logo img { max-width: 6rem; }
+    .alumni_msg_desc { min-height: auto; }
+ }
+@media(max-width:991px) {
+    .alumni_mainsec { padding-block: 3rem; }
+    .gridbox_three { grid-template-columns: 1fr 1fr; gap:3rem 2.5rem; }
+ }
+@media(max-width:767px) {
+    .alumni_header_right { display: flex; position: absolute; bottom: 5rem; }
+    .gridbox_three { grid-template-columns:  1fr; gap: 1.5rem; }
+    .alumni_mainsec .alumni_img { height: 40rem; }
+ }

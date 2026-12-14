@@ -1,0 +1,38 @@
+    .school_stats_wrapper{padding-block:3rem 0;padding-inline:7rem;position:relative;margin-bottom:10rem;}
+    .school_stats_wrapper ul{display:grid;grid-template-columns:repeat(4,1fr);list-style-type:none;padding:3.2rem 6rem;background-color:#fff;margin-top:-6rem;gap:8rem;box-shadow:0px 36px 99px #CF1E621C;border-bottom:0.4rem solid var(--color-f9);z-index:9;position:relative;}
+    .school_stats_wrapper ul li{display:flex;align-items:center;gap:1.2rem;font:var(--font-20);position:relative;}
+    .school_stats_wrapper ul li:nth-child(1)::after,.school_stats_wrapper ul li:nth-child(2)::after{background-color:var(--color-d5);width:0.1rem;top:-1rem;bottom:-1rem;right:-4rem;position:absolute;content:"";}
+    .school_stats_wrapper ul li h3{font:var(--font-62);letter-spacing:-2.48px;font-weight:400;color:var(--color-cf);}
+    .school_stats_wrapper ul li h3 sup{font:var(--font-21);letter-spacing:-0.84px;top:-3.5rem; margin-left: 0.3rem;}
+
+
+@media(max-width:1536px){
+    .school_stats_wrapper{margin-bottom:4.4rem;padding-block:2rem;}
+    .school_stats_wrapper .container{max-width:min(934px,68.3748vw);}
+    .school_stats_wrapper ul{padding:2.2rem 3rem;}
+    .school_stats_wrapper .col-lg-10{width:100%;}
+    .school_stats_wrapper ul li{gap:1rem;}
+    .school_stats_wrapper ul li h3 sup{top:-1em;letter-spacing:0;}
+    .school_stats_wrapper ul li:first-child:after, .school_stats_wrapper ul li:nth-child(2):after{top:0rem;bottom:0rem;}
+}
+@media(max-width:991px){
+    .school_stats_wrapper { padding-inline:0rem; margin-bottom: 0; padding-block: 2rem 0; }
+    .school_stats_wrapper .container { max-width: 100%; }
+    .about_soet .container { max-width: 100%; }
+    .school_stats_wrapper ul{gap: 3rem;margin-top: 2rem; }
+    .school_stats_wrapper ul li:first-child:after, .school_stats_wrapper ul li:nth-child(2):after{ right: 0rem;}
+
+}
+@media(max-width:767px){
+    .school_stats_wrapper ul { grid-template-columns: 1fr; gap: 0; padding: 2.3rem 2rem 0 2rem; }
+    .school_stats_wrapper ul li { justify-content: center; margin-bottom: 2rem; padding-bottom:  2rem;  
+        padding-top: 0;        font: var(--fw-300) 1.4rem / 1.5 var(--stack);
+    }
+    .school_stats_wrapper ul li:not(:last-child) { border-bottom: 1px solid #d5d5d566; }
+    .school_stats_wrapper ul li::after { display: none; }
+    .school_stats_wrapper .container, .about_soet .container { padding-inline: 1.6rem; }
+    .school_stats_wrapper ul li h3 { font: var(--fw-600) 4.2rem / 1 var(--stack); letter-spacing: -.202rem; }
+    .school_stats_wrapper ul li img { max-width: 15.5rem; margin: 0 auto; }
+
+
+}
