@@ -2,6 +2,8 @@ import NoData from "@/components/ui/NoData";
 import apiFetch from "@/lib/api";
 import MediaGrid from "@/components/media-coverage/MediaGrid";
 
+export const dynamic = "force-dynamic";
+
 interface MediaInterface {
   title: string;
   image: string;
@@ -23,7 +25,7 @@ export default async function MediaCoveragePage() {
   );
 
   if (error) {
-    throw new Error("Failed to load Galleries");
+    return <NoData heading="Media coverage unavailable" para={error} />;
   }
 
   const mediaData = (data as MediaCoverageInterface)?.data ?? {

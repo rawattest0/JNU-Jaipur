@@ -6,6 +6,8 @@ import LeadershipGrid, {
 import PaginationWrapper from "@/components/pagination/PaginationWrapper";
 import ReactParserDynamic from "@/components/common/reactParser/ReactParserDynamic";
 
+export const dynamic = "force-dynamic";
+
 export default async function LeadershipManagement({
   searchParams,
 }: {
@@ -25,7 +27,7 @@ export default async function LeadershipManagement({
 
   const pagination = data?.data;
 
-  const combinedHTML = Object.values(cmsData?.data?.sections).join('') || '';
+  const combinedHTML = Object.values(cmsData?.data?.sections ?? {}).join('') || '';
 
   return (
     <>

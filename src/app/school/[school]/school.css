@@ -1274,7 +1274,7 @@ to { stroke-dashoffset: 0; }
 .school-school-of-life-basic-sciences-about-solbs .sbm_misgrid{ margin-top: 0;}
 .achie_grid_bx ul li:first-child figure{ min-width: 12.2rem;}
 .achie_grid_bx ul li:nth-child(2) figure{ min-width: 9.6rem;}
-.achie_grid_bx ul li::nth-child(3) figure{ min-width: 19.7rem;}
+.achie_grid_bx ul li:nth-child(3) figure{ min-width: 19.7rem;}
 .achie_grid_bx ul li p{ font: var(--font-16); font-weight: var(--fw-300);}
 .achie_grid_bx ul li:nth-child(2) p{ padding-right: 5rem;}
 .achie_grid_bx ul + p{ font: var(--font-16); text-align: center; font-weight: var(--fw-300); padding-top: 5.6rem; max-width: 106.3rem; margin: 0 auto;}

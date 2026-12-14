@@ -1,5 +1,8 @@
 import FacultyGrid from "@/components/faculty/FacultyGrid";
 import apiFetch from "@/lib/api";
+import NoData from "@/components/ui/NoData";
+
+export const dynamic = "force-dynamic";
 
 export default async function FacultyList(){
     const {data, error} = await apiFetch(`faculty`);
@@ -12,8 +15,12 @@ export default async function FacultyList(){
         if(params.school) query.set('school', params.school);
         if(params.department) query.set('department', params.department);
         const {data, error} = await apiFetch(`faculty?${query.toString()}`);
-        if(error) throw new Error("Failed to load more faculty");
+        if(error || !data?.data) throw new Error(error ?? "Failed to load more faculty");
         return data.data;
+    }
+
+    if (error || !data?.data) {
+        return <NoData heading="Faculty data unavailable" para={error ?? "Please check back soon."} />;
     }
 
     const facultyData = data.data;

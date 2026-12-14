@@ -2,6 +2,8 @@ import NoData from '@/components/ui/NoData';
 import apiFetch from '@/lib/api'
 import GalleryGrid from './GalleryGrid';
 
+export const dynamic = "force-dynamic";
+
 interface PageProps {
     searchParams: Promise<{ [key: string]: string | string[] | undefined }>
 }
@@ -39,7 +41,7 @@ export default async function NewsEventsPage({ searchParams }: PageProps) {
     const { data, error } = await apiFetch(`gallery${query.toString()?`?${query.toString()}` : ''}`);
 
     if (error) {
-        throw new Error('Failed to load Galleries')
+        return <NoData heading="Gallery unavailable" para={error} />;
     }
 
     const galleryData = (data as GalleryResponseInterface)?.gallery ?? { data: [], next_page_url:null };
