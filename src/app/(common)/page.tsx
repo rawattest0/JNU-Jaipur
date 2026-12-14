@@ -12,8 +12,6 @@ import WhyChoose from "@/components/homepage/whyChoose/WhyChoose";
 import apiFetch from "@/lib/api";
 import { cache } from "react";
 
-export const dynamic = "force-dynamic";
-
 const getHomeData = cache(async () => {
   return await apiFetch(`home-page`);
 })
