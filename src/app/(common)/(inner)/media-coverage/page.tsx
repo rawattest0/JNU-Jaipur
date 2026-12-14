@@ -2,7 +2,7 @@ import NoData from "@/components/ui/NoData";
 import apiFetch from "@/lib/api";
 import MediaGrid from "@/components/media-coverage/MediaGrid";
 
-export const dynamic = "force-dynamic";
+export const revalidate = 300;
 
 interface MediaInterface {
   title: string;

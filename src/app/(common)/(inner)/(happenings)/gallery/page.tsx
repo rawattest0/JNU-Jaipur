@@ -2,7 +2,7 @@ import NoData from '@/components/ui/NoData';
 import apiFetch from '@/lib/api'
 import GalleryGrid from './GalleryGrid';
 
-export const dynamic = "force-dynamic";
+export const revalidate = 300;
 
 interface PageProps {
     searchParams: Promise<{ [key: string]: string | string[] | undefined }>

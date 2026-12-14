@@ -6,7 +6,7 @@ import {
 } from "@/components/leadership/LeadershipGrid";
 import './schools.css'
 
-export const dynamic = "force-dynamic";
+export const revalidate = 300;
 
 export default async function SchoolPage({
   searchParams,

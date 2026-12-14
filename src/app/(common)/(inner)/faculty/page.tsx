@@ -2,7 +2,7 @@ import FacultyGrid from "@/components/faculty/FacultyGrid";
 import apiFetch from "@/lib/api";
 import NoData from "@/components/ui/NoData";
 
-export const dynamic = "force-dynamic";
+export const revalidate = 300;
 
 export default async function FacultyList(){
     const {data, error} = await apiFetch(`faculty`);

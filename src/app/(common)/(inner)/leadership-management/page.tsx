@@ -6,7 +6,7 @@ import LeadershipGrid, {
 import PaginationWrapper from "@/components/pagination/PaginationWrapper";
 import ReactParserDynamic from "@/components/common/reactParser/ReactParserDynamic";
 
-export const dynamic = "force-dynamic";
+export const revalidate = 300;
 
 export default async function LeadershipManagement({
   searchParams,
